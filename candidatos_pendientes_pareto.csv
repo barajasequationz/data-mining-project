@@ -1,0 +1,4 @@
+﻿elemento,E_out_MeV,n_E_out_MeV,evidence_docs,reaction_utility,candidate_role
+Be,2.8,1,7,0.5,moderator
+Li,1.35,1,7,0.5,detector
+He,1.0,1,1,0.0,detector
